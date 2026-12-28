@@ -1,19 +1,8 @@
-# CareLink
+# LafiyaLink
 
 Patient profile platform for in- and out-patients to track medication and consultations offline on their phone, contact doctors from home, and let hospital staff interact with patients using a unique ID as identity.
 
-Open `index.html` in a browser — no server needed, demo data only.
-
-## Demo logins
-
-- Patient: `FMC-2026-08471` / PIN `1234`
-- Lab staff: `STF-1001` / PIN `4321`
-- Doctor: `STF-1002` / PIN `4321`
-- Pharmacy: `STF-1009` / PIN `4321`
-- Nursing: `STF-1011` / PIN `4321`
-- Health Records / Front Desk: `STF-1013` / PIN `4321`
-- Billing: `STF-1015` / PIN `4321`
-- Admin: `STF-1017` / PIN `4321`
+Open `index.html` in a browser — no server needed, demo data only. Sign in with a demo patient or staff ID and PIN provided separately; no demo credentials are listed here or on the login page.
 
 ## Features
 
@@ -21,4 +10,7 @@ Open `index.html` in a browser — no server needed, demo data only.
 - Patient profile: Overview, Appointments, Medications, Consultations, Lab results, Radiology reports, Bills & payments, Messages, Requests
 - Doctor requests for Laboratory, X-ray and USS, with scan image upload
 - Private staff workspaces per department: Laboratory, Radiology, Doctors, Pharmacy, Nursing, Health Records / Front Desk, Billing, Admin
+- Clean staff dashboards: no patient history, records or information listed on landing; patient details appear only after a deliberate search, or ward selection for nurses, scoped to that one patient or ward
 - Appointment booking, billing and payments, offline Pending sync, QR scan, staff-only floating chat, Admin revenue dashboard and audit centre
+
+Demo prototype with sample data only — not for real patient data.
